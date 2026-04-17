@@ -8,8 +8,15 @@ export default function LoadingScreen() {
   const [visible, setVisible] = useState(true)
 
   useEffect(() => {
-    const timer = setTimeout(() => setVisible(false), 2800)
-    return () => clearTimeout(timer)
+    document.body.style.overflow = 'hidden'
+    const timer = setTimeout(() => {
+      setVisible(false)
+      document.body.style.overflow = ''
+    }, 2800)
+    return () => {
+      clearTimeout(timer)
+      document.body.style.overflow = ''
+    }
   }, [])
 
   return (
@@ -30,7 +37,7 @@ export default function LoadingScreen() {
           />
 
           {/* BERUANG letters */}
-          <div className="flex overflow-hidden">
+          <div className="flex overflow-hidden px-2 justify-center w-full max-w-[95vw]">
             {letters.map((letter, i) => (
               <motion.span
                 key={i}
@@ -42,7 +49,7 @@ export default function LoadingScreen() {
                   ease: [0.16, 1, 0.3, 1],
                 }}
                 className="font-display font-black text-cream uppercase leading-none"
-                style={{ fontSize: 'clamp(3.2rem, 13vw, 8.5rem)' }}
+                style={{ fontSize: 'clamp(1.8rem, 11vw, 8.5rem)' }}
               >
                 {letter}
               </motion.span>
@@ -52,15 +59,15 @@ export default function LoadingScreen() {
           {/* THRIFT subtitle */}
           <motion.span
             initial={{ opacity: 0, letterSpacing: '0.05em' }}
-            animate={{ opacity: 1, letterSpacing: '0.55em' }}
+            animate={{ opacity: 1, letterSpacing: '0.45em' }}
             transition={{ duration: 1.1, delay: 0.75, ease: 'easeOut' }}
-            className="font-display font-semibold text-rust uppercase text-xs sm:text-sm mt-3 pr-[0.55em]"
+            className="font-display font-semibold text-rust uppercase text-xs sm:text-sm mt-3 pr-[0.45em]"
           >
             THRIFT
           </motion.span>
 
           {/* Progress bar */}
-          <div className="absolute bottom-10 w-28 h-px bg-cream/10">
+          <div className="absolute bottom-8 sm:bottom-10 w-24 sm:w-28 h-px bg-cream/10">
             <motion.div
               initial={{ scaleX: 0 }}
               animate={{ scaleX: 1 }}
@@ -74,7 +81,7 @@ export default function LoadingScreen() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4, duration: 0.6 }}
-            className="absolute bottom-9 right-8 font-display text-cream/10 text-xs uppercase tracking-widest"
+            className="absolute bottom-7 sm:bottom-9 right-5 sm:right-8 font-display text-cream/10 text-xs uppercase tracking-widest"
           >
             Jakarta
           </motion.span>
