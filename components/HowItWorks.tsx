@@ -69,7 +69,7 @@ export default function HowItWorks() {
           className="mt-16 flex justify-center"
         >
           <a
-            href="https://wa.me/6281234567890"
+            href="https://wa.me/62895360103563"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-rust text-cream px-10 py-4 font-display font-semibold uppercase tracking-widest text-sm hover:bg-cream hover:text-espresso transition-colors duration-300"

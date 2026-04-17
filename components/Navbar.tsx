@@ -53,7 +53,7 @@ export default function Navbar() {
 
         {/* Desktop CTA */}
         <a
-          href="https://wa.me/6281234567890"
+          href="https://wa.me/62895360103563"
           target="_blank"
           rel="noopener noreferrer"
           className="hidden md:block bg-rust text-cream px-5 py-2.5 font-display text-xs font-semibold uppercase tracking-widest hover:bg-espresso transition-colors duration-300"
@@ -99,7 +99,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="https://wa.me/6281234567890"
+            href="https://wa.me/62895360103563"
             className="block mt-6 bg-rust text-cream text-center px-5 py-3 font-display text-sm font-semibold uppercase tracking-widest"
           >
             Hubungi Kami
