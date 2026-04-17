@@ -1,4 +1,5 @@
 "use client"
+import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { products } from '@/data/products'
 
@@ -53,33 +54,30 @@ export default function NewArrivals() {
               transition={{ duration: 0.5, delay: i * 0.08 }}
               className="group cursor-pointer"
             >
-              {/* Product image placeholder */}
-              <div
-                className="aspect-[3/4] w-full relative overflow-hidden"
-                style={{ backgroundColor: product.bg }}
-              >
-                <div className="absolute top-4 left-4">
+              {/* Product image */}
+              <div className="aspect-[3/4] w-full relative overflow-hidden bg-espresso/10">
+                <Image
+                  src={product.image}
+                  alt={product.name}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                />
+                <div className="absolute top-4 left-4 z-10">
                   <span className="bg-cream text-espresso text-xs font-display font-semibold uppercase tracking-widest px-3 py-1.5">
                     {product.category}
                   </span>
                 </div>
-                <div className="absolute top-4 right-4">
+                <div className="absolute top-4 right-4 z-10">
                   <span className={`text-xs font-body font-semibold uppercase tracking-wider px-2.5 py-1.5 ${conditionStyle[product.condition]}`}>
                     {product.condition}
                   </span>
                 </div>
 
-                {/* Decorative watermark text */}
-                <div className="absolute inset-0 flex items-center justify-center px-6">
-                  <span className="font-display font-black text-7xl uppercase opacity-[0.12] leading-none text-center text-cream">
-                    {product.category}
-                  </span>
-                </div>
-
                 {/* Hover CTA */}
-                <div className="absolute inset-0 bg-espresso/0 group-hover:bg-espresso/40 transition-all duration-300 flex items-end justify-center pb-6 opacity-0 group-hover:opacity-100">
+                <div className="absolute inset-0 bg-espresso/0 group-hover:bg-espresso/50 transition-all duration-300 flex items-end justify-center pb-6 opacity-0 group-hover:opacity-100 z-10">
                   <a
-                    href="https://wa.me/6281234567890"
+                    href="https://wa.me/62895360103563"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-cream text-espresso px-6 py-2.5 font-display font-semibold uppercase tracking-widest text-xs hover:bg-rust hover:text-cream transition-colors duration-200"

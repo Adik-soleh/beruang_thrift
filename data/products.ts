@@ -6,8 +6,13 @@ export interface Product {
   condition: 'Good' | 'Very Good' | 'Excellent'
   category: string
   bg: string
+  image: string
   collection: string
   isNew?: boolean
+}
+
+function px(id: number) {
+  return `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=600&h=800&fit=crop`
 }
 
 export const products: Product[] = [
@@ -20,6 +25,7 @@ export const products: Product[] = [
     condition: 'Good',
     category: 'Tops',
     bg: '#C84B31',
+    image: px(5333281),
     collection: 'streetwear',
     isNew: true,
   },
@@ -31,6 +37,7 @@ export const products: Product[] = [
     condition: 'Good',
     category: 'Tops',
     bg: '#1C1208',
+    image: px(19461553),
     collection: 'streetwear',
   },
   {
@@ -41,6 +48,7 @@ export const products: Product[] = [
     condition: 'Excellent',
     category: 'Tops',
     bg: '#3D3530',
+    image: px(19461558),
     collection: 'streetwear',
     isNew: true,
   },
@@ -52,6 +60,7 @@ export const products: Product[] = [
     condition: 'Very Good',
     category: 'Bottoms',
     bg: '#4A3728',
+    image: px(17037339),
     collection: 'streetwear',
   },
   {
@@ -62,6 +71,7 @@ export const products: Product[] = [
     condition: 'Very Good',
     category: 'Tops',
     bg: '#2C2416',
+    image: px(33735112),
     collection: 'streetwear',
     isNew: true,
   },
@@ -75,6 +85,7 @@ export const products: Product[] = [
     condition: 'Very Good',
     category: 'Denim',
     bg: '#8B7355',
+    image: px(2815417),
     collection: 'vintage',
     isNew: true,
   },
@@ -86,6 +97,7 @@ export const products: Product[] = [
     condition: 'Very Good',
     category: 'Knitwear',
     bg: '#7B3F00',
+    image: px(2908870),
     collection: 'vintage',
   },
   {
@@ -96,6 +108,7 @@ export const products: Product[] = [
     condition: 'Excellent',
     category: 'Outerwear',
     bg: '#6B5344',
+    image: px(12317767),
     collection: 'vintage',
     isNew: true,
   },
@@ -107,6 +120,7 @@ export const products: Product[] = [
     condition: 'Good',
     category: 'Tops',
     bg: '#9E8060',
+    image: px(141651),
     collection: 'vintage',
   },
   {
@@ -117,6 +131,7 @@ export const products: Product[] = [
     condition: 'Excellent',
     category: 'Outerwear',
     bg: '#A0784A',
+    image: px(29346779),
     collection: 'vintage',
     isNew: true,
   },
@@ -130,6 +145,7 @@ export const products: Product[] = [
     condition: 'Excellent',
     category: 'Outerwear',
     bg: '#4A5240',
+    image: px(8497715),
     collection: 'y2k-era',
     isNew: true,
   },
@@ -141,6 +157,7 @@ export const products: Product[] = [
     condition: 'Excellent',
     category: 'Bottoms',
     bg: '#2D4A2D',
+    image: px(19220710),
     collection: 'y2k-era',
   },
   {
@@ -151,6 +168,7 @@ export const products: Product[] = [
     condition: 'Very Good',
     category: 'Tops',
     bg: '#5D3754',
+    image: px(6274493),
     collection: 'y2k-era',
     isNew: true,
   },
@@ -162,6 +180,7 @@ export const products: Product[] = [
     condition: 'Excellent',
     category: 'Outerwear',
     bg: '#3A5F5A',
+    image: px(10392373),
     collection: 'y2k-era',
     isNew: true,
   },
@@ -173,6 +192,7 @@ export const products: Product[] = [
     condition: 'Good',
     category: 'Tops',
     bg: '#8B5E3C',
+    image: px(1766665),
     collection: 'y2k-era',
   },
 ]
