@@ -66,22 +66,22 @@ export default function Collections() {
             >
             <Link
               href={`/koleksi/${col.slug}`}
-              className={`${col.bg} ${col.text} p-8 lg:p-10 cursor-pointer group relative overflow-hidden block`}
+              className={`${col.bg} ${col.text} p-6 sm:p-8 lg:p-10 cursor-pointer group relative overflow-hidden block`}
             >
               {/* Decorative background number */}
               <span className="absolute top-4 right-6 font-display font-black text-[7rem] opacity-10 leading-none select-none">
                 0{col.id}
               </span>
 
-              <div className="relative z-10 flex flex-col min-h-[240px] justify-between">
+              <div className="relative z-10 flex flex-col min-h-[200px] sm:min-h-[240px] justify-between">
                 <div>
                   <span className={`${col.accent} text-xs uppercase tracking-widest font-body font-semibold`}>
                     {col.count}
                   </span>
-                  <h3 className="font-display font-black text-4xl uppercase mt-2 leading-none">
+                  <h3 className="font-display font-black text-2xl sm:text-3xl md:text-4xl uppercase mt-2 leading-none">
                     {col.title}
                   </h3>
-                  <p className="mt-4 text-sm opacity-60 font-body leading-relaxed max-w-[200px]">
+                  <p className="mt-3 text-sm opacity-60 font-body leading-relaxed max-w-[180px] sm:max-w-[200px]">
                     {col.subtitle}
                   </p>
                 </div>
